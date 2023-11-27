@@ -12,6 +12,6 @@ UPM Packages by 3rd parties
 
 | Name        | Web                                   | Version | Package URL                                                         |
 | ----------- | ------------------------------------- | ------- | ------------------------------------------------------------------- |
-| VRM Shaders | [hp](https://github.com/vrm-c/UniVRM) | 0.115.0 | https://github.com/vrm-c/UniVRM.git?path=/Assets/VRMShaders#0.115.0 |
+| VRM Shaders | [hp](https://github.com/vrm-c/UniVRM) | 0.115.0 | https://github.com/vrm-c/UniVRM.git?path=/Assets/VRMShaders#v0.115.0 |
 | UniGLTF     | [hp](https://github.com/vrm-c/UniVRM) | 0.115.0 | https://github.com/vrm-c/UniVRM.git?path=/Assets/UniGLTF#v0.115.0   |
 | VRM         | [hp](https://github.com/vrm-c/UniVRM) | 0.115.0 | https://github.com/vrm-c/UniVRM.git?path=/Assets/VRM#v0.115.0       |
