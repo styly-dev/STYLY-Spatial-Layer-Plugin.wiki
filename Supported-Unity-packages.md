@@ -2,17 +2,17 @@ STYLY VisionOS Plugin for Unity supports Unity packages listed bellow.
 
 UPM Packages by Unity
 
-| Name             | Web                                                     | Version | Package name                    |
-| ---------------- | ------------------------------------------------------- | ------- | ------------------------------- |
+| Name             | Web                                                  | Version | Package name                    |
+| ---------------- | ---------------------------------------------------- | ------- | ------------------------------- |
 | glTFast          | [hp](https://github.com/atteneder/glTFast)              | 6.0.1   | com.unity.cloud.gltfast         |
 | Visual Scripting | [hp](https://unity.com/features/unity-visual-scripting) | 1.9.1   | com.unity.visualscripting       |
 | Newtonsoft Json  | [hp](https://www.newtonsoft.com/json)                   | 3.2.1   | com.unity.nuget.newtonsoft-json |
-
-UPM Packages by 3rd parties
-
-| Name        | Web                                   | Version | Package URL                                                         |
-| ----------- | ------------------------------------- | ------- | ------------------------------------------------------------------- |
-| VRM Shaders | [hp](https://github.com/vrm-c/UniVRM) | 0.115.0 | https://github.com/vrm-c/UniVRM.git?path=/Assets/VRMShaders#v0.115.0 |
-| UniGLTF     | [hp](https://github.com/vrm-c/UniVRM) | 0.115.0 | https://github.com/vrm-c/UniVRM.git?path=/Assets/UniGLTF#v0.115.0   |
-| VRM         | [hp](https://github.com/vrm-c/UniVRM) | 0.115.0 | https://github.com/vrm-c/UniVRM.git?path=/Assets/VRM#v0.115.0       |
-| VRM-1.0     | [hp](https://github.com/vrm-c/UniVRM) | 0.115.0 | https://github.com/vrm-c/UniVRM.git?path=/Assets/VRM10#v0.115.0     |
+| PolySpatial VisionOS | [hp](https://docs.unity3d.com/Packages/com.unity.polyspatial.visionos@0.6/manual/) | 0.x.x | |
+| PolySpatial VisionOS | [hp](https://docs.unity3d.com/Packages/com.unity.polyspatial.visionos@0.6/manual/) | 0.x.x | |
+| PolySpatial VisionOS | [hp](https://docs.unity3d.com/Packages/com.unity.polyspatial.visionos@0.6/manual/) | 0.x.x | |
+| PolySpatial VisionOS | [hp](https://docs.unity3d.com/Packages/com.unity.polyspatial.visionos@0.6/manual/) | 0.x.x | |
+| PolySpatial_VisualScriptingNodes | hp | 0.x.x | com.afjk.polyspatial-visualscripting-nodes |
+| VRM-1.0                      | [hp](https://github.com/vrm-c/UniVRM)                          | 0.115.0 | com.vrmc.univrm                            |
+| VRM Shaders                  | [hp](https://github.com/vrm-c/UniVRM)                          | 0.115.0 | com.vrmc.vrmshaders                        |
+| VRM_VisualScriptingNodes     | [hp](https://github.com/from2001/VRM_VisualScriptingNodes)     | 0.xxxxx | com.from2001.vrm-visualscripting-nodes     |
+| glTFast_VisualScriptingNodes | [hp](https://github.com/from2001/glTFast_VisualScriptingNodes) | 0.xxxxx | com.from2001.gltfast-visualscripting-nodes |
