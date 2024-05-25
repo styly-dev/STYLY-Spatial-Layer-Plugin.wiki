@@ -1,3 +1,6 @@
+# About
+This page holds assets used from Unity scenes of content samples.
+
 # Images
 Cathedral  
 ![Cathedral](https://github.com/styly-dev/STYLY-Spatial-Layer-Plugin/assets/5511161/ca92de7f-e221-4f7e-b780-776af3c9124d)
