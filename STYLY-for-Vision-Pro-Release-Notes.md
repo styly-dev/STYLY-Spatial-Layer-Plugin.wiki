@@ -2,8 +2,8 @@
 ## What's new
 - Updated base Unity version 2022.3.27f1
 - Updated Poly Spatial version 1.2.3
-- Introduced hand-tracking for creators (Please check samples in our plugin)
-- Introduced environment mesh (Please check samples in our plugin)
+- Introduced hand-tracking for creators (Please check samples in the plugin)
+- Introduced environment mesh (Please check samples in the plugin)
 
 ## Quotes
 - Please use Unity 2022.3.27.f1 to create content.
