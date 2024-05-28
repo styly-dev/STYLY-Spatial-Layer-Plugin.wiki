@@ -6,4 +6,8 @@
 - Introduced environment mesh (Please check samples in our plugin)
 
 ## Quotes
-If particle system objects are in inactive state, when the next content opened the app crashes. (STYLY is waiting for Unity's fix)
+- Please use Unity 2022.3.27.f1 to create content.
+- If particle system objects are in inactive state, when the next content opened the app crashes. (STYLY is waiting for Unity's fix)
+
+## Notes
+The plugin was also updated. We added many sample contents.
