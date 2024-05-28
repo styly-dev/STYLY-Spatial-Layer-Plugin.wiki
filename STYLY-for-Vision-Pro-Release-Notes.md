@@ -4,5 +4,5 @@
 - Introduced hand-tracking for creators (Please check samples in our plugin)
 - Introduced environment mesh (Please check samples in our plugin)
 
-## Quotes
+Quotes  
 If particle system objects are in inactive state, when the next content opened the app crashes. (STYLY is waiting for Unity's fix)
