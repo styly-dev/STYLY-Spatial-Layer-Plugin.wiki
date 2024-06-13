@@ -7,6 +7,7 @@ Here's the list of samples
 
 ## Dance VRM avatar
 Loads a sample avatar [VRM](https://vrm.dev/) 3D model by a URL into the content and attach an animation.
+
 Unity Scene: `Get External Resources/Dance VRM avatar/Load and animate VRM avatar Sample`
 
 ## Display Online 3D model
