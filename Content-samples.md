@@ -3,7 +3,7 @@ This plugin has content sample scenes in Assets/Samples-STYLY folder.
 Here's the list of samples
 
 # For use of external data files
-`Get External Resources/`
+Folder of this category: `Get External Resources/`
 
 ## Dance VRM avatar
 Loads a sample avatar [VRM](https://vrm.dev/) 3D model by a URL into the content and attach an animation.
