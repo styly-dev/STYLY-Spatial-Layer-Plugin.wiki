@@ -6,5 +6,5 @@ Here's the list of samples
 `Get External Resources/`
 
 ## Dance VRM avatar
-Gets avatar [VRM](https://vrm.dev/) 3d models by URL into the content.
-Please check `Get External Resources/Dance VRM avatar/Load and animate VRM avatar Sample.unity`
+Loads a sample avatar [VRM](https://vrm.dev/) 3D model by a URL into the content.
+Please check `Get External Resources/Dance VRM avatar/Load and animate VRM avatar Sample` Unity scene.
