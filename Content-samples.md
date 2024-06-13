@@ -2,7 +2,9 @@ This plugin has content sample scenes in `Assets/Samples-STYLY` folder.
 
 Here's the list of samples
 
-# Get External Resources: For use of files on servers
+# Get External Resources
+Samples for use of files on servers.
+
 Folder of this category: `Get External Resources/`
 
 ## Dance VRM avatar
@@ -30,10 +32,20 @@ Loads a sample online mp4 video file and plays it.
 
 Unity Scene: `Get External Resources/Play Online Video/Play Online Video Sample`
 
-# Hand Interactions: For use of hand tracking features
+# Hand Interactions
+Samples for use of hand tracking features.
 Folder of this category: `Hand Interactions/`
 
 ## Head and Hand tracker
 A sample to attach objects to head and hands. Simple cubes and spheres will be on your hands and heads when you upload the sample content.
 
 Unity Scene: `Hand Interactions/Head and Hand tracker/Head and Hand tracker Sample`
+
+# Spatial Recognition
+This feature empowers your content with using surroundings.
+
+Folder of this category: `Spatial Recognition/`
+
+# Real Time Meshing with Color Material
+
+Unity Scene: `Spatial Recognition/Head and Hand tracker/Head and Hand tracker Sample`
