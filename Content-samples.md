@@ -14,3 +14,18 @@ Unity Scene: `Get External Resources/Dance VRM avatar/Load and animate VRM avata
 Loads a sample machine glTF 3D model by a URL.
 
 Unity Scene: `Get External Resources/Display Online 3D model/Display Online 3D model Sample`
+
+## Load Online JSON
+Loads a sample online [JSON](https://en.wikipedia.org/wiki/JSON) file which has list of image URLs and show the images and the titles.
+
+Unity Scene: `Get External Resources/Load Online JSON/Load Online JSON Sample`
+
+## Play Online Music
+Loads a sample online mp3 music file and plays it.
+
+Unity Scene: `Get External Resources/Play Online Music/Play Online Music Sample`
+
+## Play Online Video
+Loads a sample online mp4 video file and plays it.
+
+Unity Scene: `Get External Resources/Play Online Video/Play Online Video Sample`
