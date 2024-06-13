@@ -50,3 +50,8 @@ Folder of this category: `Spatial Recognition/`
 Semi-transparent Yellow mesh of users' environment (floor, walls and physical objects) are automatically generated.
 
 Unity Scene: `Spatial Recognition/Real Time Meshing/Real Time Meshing with Color Material Sample`
+
+# Real Time Meshing Occlusion and Collider
+Transparent meshes are automatically generated and balls are rolls on floor, tables, etc.
+
+Unity Scene: `Spatial Recognition/Real Time Meshing/Real Time Meshing Occlusion and Collider Sample`
