@@ -11,5 +11,6 @@ Loads a sample avatar [VRM](https://vrm.dev/) 3D model by a URL into the content
 Unity Scene: `Get External Resources/Dance VRM avatar/Load and animate VRM avatar Sample`
 
 ## Display Online 3D model
+Loads a glTF 3D model by a URL.
 
 Unity Scene: `Get External Resources/Display Online 3D model/Display Online 3D model Sample`
