@@ -16,7 +16,7 @@ Loads a sample machine glTF 3D model by a URL.
 Unity Scene: `Get External Resources/Display Online 3D model/Display Online 3D model Sample`
 
 ## Load Online JSON
-Loads a sample online [JSON](https://en.wikipedia.org/wiki/JSON) file which has list of image URLs and show the images and the titles.
+Loads a sample online [JSON](https://en.wikipedia.org/wiki/JSON) file which has list of image URLs and show the images and the titles. Please check the node graph implementation of VisualScripting for checking how to parse the JSON.
 
 Unity Scene: `Get External Resources/Load Online JSON/Load Online JSON Sample`
 
