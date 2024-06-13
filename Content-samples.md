@@ -36,4 +36,4 @@ Folder of this category: `Hand Interactions/`
 ## Head and Hand tracker
 A sample to attach objects to head and hands. Simple cubes and spheres will be on your hands and heads when you upload the sample content.
 
-Unity Scene: `Get External Resources/Head and Hand tracker/Head and Hand tracker Sample`
+Unity Scene: `Hand Interactions/Head and Hand tracker/Head and Hand tracker Sample`
