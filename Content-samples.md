@@ -47,5 +47,6 @@ This feature empowers your content with using surroundings.
 Folder of this category: `Spatial Recognition/`
 
 # Real Time Meshing with Color Material
+Semi-transparent Yellow mesh of users' environment (floor, walls and physical objects) are automatically generated.
 
-Unity Scene: `Spatial Recognition/Head and Hand tracker/Head and Hand tracker Sample`
+Unity Scene: `Spatial Recognition/Real Time Meshing/Real Time Meshing with Color Material Sample`
