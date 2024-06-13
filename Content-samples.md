@@ -2,6 +2,17 @@ This plugin has content sample scenes in `Assets/Samples-STYLY` folder.
 
 Here's the list of samples
 
+# Basic Samples
+Very basic samples.
+
+Folder of this category: `visionOS Basic Samples/`
+
+## Bounded Volume
+Bounded type of content is displayed in a limited area (width x height x thickness = 1m x 1m x 1m).
+A sphere is lying in the volume. The red frame in the scene is not the content and just an indicator for the area boundaries.
+
+Unity Scene: `visionOS Basic Samples/Bounded Volume/Simple Bounded Sample`
+
 # Get External Resources
 Samples for use of files on servers.
 
