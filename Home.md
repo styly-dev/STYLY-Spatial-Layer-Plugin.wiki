@@ -6,5 +6,5 @@ This is the Wiki for STYLY spatial layer plugin.
 - [visionOS app download](https://apps.apple.com/us/app/styly-for-vision-pro/id6475184828)
 
 # Pages
-- [About content samples included in tempalte](https://github.com/styly-dev/STYLY-Spatial-Layer-Plugin/wiki/Content-samples)
+- [About content samples included in template](https://github.com/styly-dev/STYLY-Spatial-Layer-Plugin/wiki/Content-samples)
 - [STYLY for Vision Pro Release Notes](https://github.com/styly-dev/STYLY-Spatial-Layer-Plugin/wiki/STYLY-for-Vision-Pro-Release-Notes)
