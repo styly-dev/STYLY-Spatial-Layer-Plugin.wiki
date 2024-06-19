@@ -7,4 +7,5 @@ This is the Wiki for STYLY spatial layer plugin.
 
 # Pages
 - [About content samples included in template](https://github.com/styly-dev/STYLY-Spatial-Layer-Plugin/wiki/Content-samples)
+- [FAQ](https://github.com/styly-dev/STYLY-Spatial-Layer-Plugin/wiki/FAQ)
 - [STYLY for Vision Pro Release Notes](https://github.com/styly-dev/STYLY-Spatial-Layer-Plugin/wiki/STYLY-for-Vision-Pro-Release-Notes)
