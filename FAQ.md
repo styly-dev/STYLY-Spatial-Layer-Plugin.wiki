@@ -8,3 +8,6 @@ NO. You cannot use your project as it is. If you switch rendering pipeline to UR
 On Unity Editor, please open Package Manager (`Window` --> `Package Manager`) and update `STYLY Spatial Layer Plugin`. The samples cannot be updated by any ways. If you want to try new sample contents, please download [the latest template](https://api.github.com/repos/styly-dev/STYLY-visionOS-Plugin/zipball/).
 
 ![スクリーンショット 2024-06-19 165307](https://github.com/styly-dev/STYLY-Spatial-Layer-Plugin/assets/5511161/665e8f6a-e44e-409c-81c0-456e78dd4b37)
+
+# How large is the upload limit?
+Currently we do not have file size limit for uploading. However, we strongly recommend to create content within 100MB.
