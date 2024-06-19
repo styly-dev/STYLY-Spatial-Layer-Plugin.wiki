@@ -4,6 +4,7 @@ This is the Wiki for STYLY spatial layer plugin.
 - [STYLY for Vision Pro content upload web UI](https://spatial-layer.styly.cc/)
 - [Content template download](https://api.github.com/repos/styly-dev/STYLY-visionOS-Plugin/zipball/)
 - [visionOS app download](https://apps.apple.com/us/app/styly-for-vision-pro/id6475184828)
+- [Simulator app download](https://drive.google.com/uc?export=download&id=1GR4Xw14_gMSG_fW7dyXPoTyFde4D6Vwz)
 
 # Pages
 - [About content samples included in template](https://github.com/styly-dev/STYLY-Spatial-Layer-Plugin/wiki/Content-samples)
