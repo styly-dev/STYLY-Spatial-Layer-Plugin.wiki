@@ -1,4 +1,4 @@
-# Can I use Unity project which I created for [STYLY](https://gallery.styly.cc) for non-visionOS platforms?
+# Can I use my Unity project which I created for [STYLY](https://gallery.styly.cc) for non-visionOS platforms?
 NO. You cannot use your project as it is. If you switch rendering pipeline to URP, you can. However, switching to URP from other pipeline is very hard. We recommend to start from scratch (3D model files can be reused).
 
 # I'm using old template with old plugin version. How can I migrate to the latest version?
