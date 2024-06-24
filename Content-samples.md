@@ -13,6 +13,11 @@ A sphere is lying in the volume. The red frame in the scene is not the content a
 
 Unity Scene: `visionOS Basic Samples/Bounded Volume/Simple Bounded Sample`
 
+Can you check behavior on tools?
+| Unity Editor | visionOS simulator |
+| ---- | ---- |
+| ✅ | ✅ |
+
 # Get External Resources
 Samples for use of files on servers.
 
@@ -23,25 +28,50 @@ Loads a sample girl avatar [VRM](https://vrm.dev/) 3D model by a URL into the co
 
 Unity Scene: `Get External Resources/Dance VRM avatar/Load and animate VRM avatar Sample`
 
+Can you check behavior on tools?
+| Unity Editor | visionOS simulator |
+| ---- | ---- |
+| ✅ | ✅ |
+
 ## Display Online 3D model
 Loads a sample machine glTF 3D model by a URL.
 
 Unity Scene: `Get External Resources/Display Online 3D model/Display Online 3D model Sample`
+
+Can you check behavior on tools?
+| Unity Editor | visionOS simulator |
+| ---- | ---- |
+| ✅ | ✅ |
 
 ## Load Online JSON
 Loads a sample online [JSON](https://en.wikipedia.org/wiki/JSON) file which has list of image URLs and show the images and the titles. Please check the node graph implementation of VisualScripting for checking how to parse the JSON.
 
 Unity Scene: `Get External Resources/Load Online JSON/Load Online JSON Sample`
 
+Can you check behavior on tools?
+| Unity Editor | visionOS simulator |
+| ---- | ---- |
+| ✅ | ✅ |
+
 ## Play Online Music
 Loads a sample online mp3 music file and plays it.
 
 Unity Scene: `Get External Resources/Play Online Music/Play Online Music Sample`
 
+Can you check behavior on tools?
+| Unity Editor | visionOS simulator |
+| ---- | ---- |
+| ✅ | ✅ |
+
 ## Play Online Video
 Loads a sample online mp4 video file and plays it.
 
 Unity Scene: `Get External Resources/Play Online Video/Play Online Video Sample`
+
+Can you check behavior on tools?
+| Unity Editor | visionOS simulator |
+| ---- | ---- |
+| ✅ | ✅ |
 
 # Hand Interactions
 Samples for use of hand tracking features.
@@ -51,6 +81,11 @@ Folder of this category: `Hand Interactions/`
 A sample to attach objects to head and hands. Simple cubes and spheres will be on your hands and heads when you upload the sample content.
 
 Unity Scene: `Hand Interactions/Head and Hand tracker/Head and Hand tracker Sample`
+
+Can you check behavior on tools?
+| Unity Editor | visionOS simulator |
+| ---- | ---- |
+| ❌ | ❌ |
 
 # Spatial Recognition
 This feature empowers your content with using surroundings.
@@ -62,7 +97,18 @@ Semi-transparent Yellow mesh of users' environment (floor, walls and physical ob
 
 Unity Scene: `Spatial Recognition/Real Time Meshing/Real Time Meshing with Color Material Sample`
 
+Can you check behavior on tools?
+| Unity Editor | visionOS simulator |
+| ---- | ---- |
+| ❌ | ❌ |
+
 ## Real Time Meshing Occlusion and Collider
 Transparent meshes are automatically generated and balls are rolls on floor, tables, etc.
 
 Unity Scene: `Spatial Recognition/Real Time Meshing/Real Time Meshing Occlusion and Collider Sample`
+
+
+Can you check behavior on tools?
+| Unity Editor | visionOS simulator |
+| ---- | ---- |
+| ❌ | ❌ |
