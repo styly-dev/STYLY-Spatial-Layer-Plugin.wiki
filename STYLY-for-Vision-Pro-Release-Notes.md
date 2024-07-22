@@ -1,3 +1,8 @@
+# v1.1.1 - July 28th, 2024
+## Notes
+- Introduced some bug fixes.
+- Added app version number in the About panel. Please tell it to us when you report bugs or feedback.
+
 # v1.0.13 - May 28th, 2024
 ## What's new
 - Updated base Unity version 2022.3.27f1
