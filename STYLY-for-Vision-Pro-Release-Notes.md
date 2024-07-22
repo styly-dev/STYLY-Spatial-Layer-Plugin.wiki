@@ -1,4 +1,4 @@
-# v1.1.1 - July 28th, 2024
+# v1.1.1 - July 19th, 2024
 ## Notes
 - Introduced some bug fixes.
 - Added app version number in the About panel. Please tell it to us when you report bugs or feedback.
