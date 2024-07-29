@@ -19,3 +19,7 @@ GOOD ✅
 - SpatialComputing
 - Materials
 - WebRequests
+
+# Scene structure
+Please name GameObjects to upload as "UploadThisAsPrefab" to let users of this template know which GameObjects to make into Prefabs and upload STYLY.
+![screenshot](https://github.com/user-attachments/assets/e28af312-06e4-4ba4-818b-c9695e67298b)
