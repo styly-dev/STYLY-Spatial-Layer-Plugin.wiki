@@ -73,6 +73,23 @@ Can you check behavior on tools?
 | ---- | ---- |
 | ✅ | ✅ |
 
+After you start the scene you will find the following scene structure
+
+<img width="336" alt="image" src="https://github.com/user-attachments/assets/814fcfa7-9ebb-44ae-aa5e-67582dd432d5">
+
+In this scene you will be able to find a cube that uses a video as a texture. This video can be hosted locally or passed as an online reference using an URL. 
+
+To do this, select the `Cube` under `Play Video (Upload this prefab)` and the inspector window should like like the following image:
+
+<img width="413" alt="image" src="https://github.com/user-attachments/assets/b536d380-6c7c-4388-a2b0-bbb3c430325c">
+
+In the `Video Player` section you will find parameters that can be changed according to the prefab that you want to create. In order to change the video, please use the following two sections:
+
+1. Source: Select if the video is hosted locally or online
+2. URL: The reference to the video
+
+With these changes the cube should be showing your selected video after you click the play button. Feel free to play with the other options to achieve a different result. When you are happy with the result, remember to upload the prefab to be able to use it.
+
 # Hand Interactions
 Samples for use of hand tracking features.
 Folder of this category: `Hand Interactions/`
