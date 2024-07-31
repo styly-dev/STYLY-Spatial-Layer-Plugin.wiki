@@ -107,6 +107,8 @@ Can you check behavior on tools?
 ## Object interaction
 A sample to interact with virtual objects. You can grab and scale cubes.
 
+Unity Scene: `Hand Interactions/Object Interaction/Object Interaction`
+
 Can you check behavior on tools?
 | Unity Editor | visionOS simulator |
 | ---- | ---- |
