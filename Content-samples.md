@@ -18,55 +18,55 @@ Can you check behavior on tools?
 | ---- | ---- |
 | ✅ | ✅ |
 
-# Get External Resources
+# External Resources
 Samples for use of files on servers.
 
-Folder of this category: `Get External Resources/`
+Folder of this category: `External Resources/`
 
-## Dance VRM avatar
+## VRM avatar
 Loads a sample girl avatar [VRM](https://vrm.dev/) 3D model by a URL into the content and attach an animation.
 
-Unity Scene: `Get External Resources/Dance VRM avatar/Load and animate VRM avatar Sample`
+Unity Scene: `External Resources/Dance VRM avatar/Load and animate VRM avatar Sample`
 
 Can you check behavior on tools?
 | Unity Editor | visionOS simulator |
 | ---- | ---- |
 | ✅ | ✅ |
 
-## Display Online 3D model
+## Online 3D model
 Loads a sample machine glTF 3D model by a URL.
 
-Unity Scene: `Get External Resources/Display Online 3D model/Display Online 3D model Sample`
+Unity Scene: `External Resources/Display Online 3D model/Display Online 3D model Sample`
 
 Can you check behavior on tools?
 | Unity Editor | visionOS simulator |
 | ---- | ---- |
 | ✅ | ✅ |
 
-## Load Online JSON
+## Online JSON
 Loads a sample online [JSON](https://en.wikipedia.org/wiki/JSON) file which has list of image URLs and show the images and the titles. Please check the node graph implementation of VisualScripting for checking how to parse the JSON.
 
-Unity Scene: `Get External Resources/Load Online JSON/Load Online JSON Sample`
+Unity Scene: `External Resources/Load Online JSON/Load Online JSON Sample`
 
 Can you check behavior on tools?
 | Unity Editor | visionOS simulator |
 | ---- | ---- |
 | ✅ | ✅ |
 
-## Play Online Music
+## Online Music
 Loads a sample online mp3 music file and plays it.
 
-Unity Scene: `Get External Resources/Play Online Music/Play Online Music Sample`
+Unity Scene: `External Resources/Play Online Music/Play Online Music Sample`
 
 Can you check behavior on tools?
 | Unity Editor | visionOS simulator |
 | ---- | ---- |
 | ✅ | ✅ |
 
-## Play Online Video
+## Online Video
 Loads a sample online mp4 video file and plays it.
 
-Unity Scene: `Get External Resources/Play Online Video/Play Online Video Sample`
+Unity Scene: `External Resources/Play Online Video/Play Online Video Sample`
 
 Can you check behavior on tools?
 | Unity Editor | visionOS simulator |
@@ -98,6 +98,14 @@ Folder of this category: `Hand Interactions/`
 A sample to attach objects to head and hands. Simple cubes and spheres will be on your hands and heads when you upload the sample content.
 
 Unity Scene: `Hand Interactions/Head and Hand tracker/Head and Hand tracker Sample`
+
+Can you check behavior on tools?
+| Unity Editor | visionOS simulator |
+| ---- | ---- |
+| ❌ | ❌ |
+
+## Object interaction
+A sample to interact with virtual objects. You can grab and scale cubes.
 
 Can you check behavior on tools?
 | Unity Editor | visionOS simulator |
