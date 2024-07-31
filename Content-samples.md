@@ -23,10 +23,10 @@ Samples for use of files on servers.
 
 Folder of this category: `External Resources/`
 
-## VRM avatar
+## Online VRM avatar
 Loads a sample girl avatar [VRM](https://vrm.dev/) 3D model by a URL into the content and attach an animation.
 
-Unity Scene: `External Resources/Dance VRM avatar/Load and animate VRM avatar Sample`
+Unity Scene: `External Resources/Online VRM avatar/Load and animate VRM avatar Sample`
 
 Can you check behavior on tools?
 | Unity Editor | visionOS simulator |
@@ -36,7 +36,7 @@ Can you check behavior on tools?
 ## Online 3D model
 Loads a sample machine glTF 3D model by a URL.
 
-Unity Scene: `External Resources/Display Online 3D model/Display Online 3D model Sample`
+Unity Scene: `External Resources/Online 3D model/Display Online 3D model Sample`
 
 Can you check behavior on tools?
 | Unity Editor | visionOS simulator |
@@ -46,7 +46,7 @@ Can you check behavior on tools?
 ## Online JSON
 Loads a sample online [JSON](https://en.wikipedia.org/wiki/JSON) file which has list of image URLs and show the images and the titles. Please check the node graph implementation of VisualScripting for checking how to parse the JSON.
 
-Unity Scene: `External Resources/Load Online JSON/Load Online JSON Sample`
+Unity Scene: `External Resources/Online JSON/Load Online JSON Sample`
 
 Can you check behavior on tools?
 | Unity Editor | visionOS simulator |
@@ -56,7 +56,7 @@ Can you check behavior on tools?
 ## Online Music
 Loads a sample online mp3 music file and plays it.
 
-Unity Scene: `External Resources/Play Online Music/Play Online Music Sample`
+Unity Scene: `External Resources/Online Music/Play Online Music Sample`
 
 Can you check behavior on tools?
 | Unity Editor | visionOS simulator |
@@ -66,7 +66,7 @@ Can you check behavior on tools?
 ## Online Video
 Loads a sample online mp4 video file and plays it.
 
-Unity Scene: `External Resources/Play Online Video/Play Online Video Sample`
+Unity Scene: `External Resources/Online Video/Play Online Video Sample`
 
 Can you check behavior on tools?
 | Unity Editor | visionOS simulator |
