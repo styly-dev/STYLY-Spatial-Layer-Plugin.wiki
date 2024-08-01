@@ -10,6 +10,7 @@ Please do not include "For Vision Pro" or "For visionOS" in your content title s
 
 # Guideline
 - Please imagine how audience thinks when they play your content. For interactive contents, some explanation may be required.
+- Please consider the file size of your content. If your `.styly` file is over 100MB, you may want to consider reducing texture size, number of vertices in you models because it may cause long content download time.
 - If your content makes sense only for a certain environment (e.g. It makes sense only outside.), please notice that to users at the beginning of your content (e.g. popup with short description).
 
 # Notice
