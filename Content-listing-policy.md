@@ -8,3 +8,7 @@ Currently content listed in the featured list in STYLY for Vision Pro app is sel
 ## Titles
 Please do not include "For Vision Pro" since it is obvious that the content is created for Vision Pro.
 
+# Notice
+- Our staff will decide whether or not to publish your content based on the quality of your work.
+- If our application is upgraded in the future and your content no longer works, it may be withdrawn from the list.
+- We may ask questions about the content, so please provide us with your contact email address.
