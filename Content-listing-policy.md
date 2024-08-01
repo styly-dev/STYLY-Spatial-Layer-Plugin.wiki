@@ -6,7 +6,7 @@ Currently content listed in the featured list in STYLY for Vision Pro app is sel
 - Please set description (English is better)
 
 ## Titles
-Please do not include "For Vision Pro" since it is obvious that the content is created for Vision Pro.
+Please do not include "For Vision Pro" or "For visionOS" in your content title since it is obvious that the content is created for Vision Pro.
 
 # Guideline
 - Please imagine how audience thinks when they play your content. For interactive contents, some explanation may be required.
