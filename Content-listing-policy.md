@@ -8,6 +8,10 @@ Currently content listed in the featured list in STYLY for Vision Pro app is sel
 ## Titles
 Please do not include "For Vision Pro" since it is obvious that the content is created for Vision Pro.
 
+# Guideline
+- Please imagine how audience thinks when they play your content. For interactive contents, some explanation may be required.
+- If your content makes sense only for a certain environment (e.g. It makes sense only outside.), please notice that to users at the beginning of your content (e.g. popup with short description).
+
 # Notice
 - Our staff will decide whether or not to publish your content based on the quality of your work.
 - If our application is upgraded in the future and your content no longer works, it may be withdrawn from the list.
