@@ -1,5 +1,5 @@
 # Can we use our own shader (or ShaderGraph)?
-NO. You cannot use your own shader for now. I may support in the future.
+NO at this moment. You cannot use your own shader for now. We're waiting for Unity's update 🤞.
 
 # Can I use my Unity project which I created for [STYLY](https://gallery.styly.cc) for non-visionOS platforms?
 NO. You cannot use your project as it is. If you switch rendering pipeline to URP, you can. However, switching to URP from other pipeline is very hard. We recommend to start from scratch (3D model files can be reused).
