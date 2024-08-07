@@ -139,3 +139,13 @@ Can you check behavior on tools?
 | Unity Editor | visionOS simulator |
 | ---- | ---- |
 | ❌ | ❌ |
+
+## Shadow (Unity Pro required)
+A sample of casting shadow. You can learn how to cast shadows of 3D objects.
+Unity Scene: `Spatial Recognition/Shadow (Unity Pro required)/Shadow (Unity Pro required)`
+
+
+Can you check behavior on tools?
+| Unity Editor | visionOS simulator |
+| ---- | ---- |
+| ❌ | ✅ |
