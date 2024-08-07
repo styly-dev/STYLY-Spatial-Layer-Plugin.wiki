@@ -1,5 +1,5 @@
 # About
-This page holds assets used from Unity scenes of content samples.
+This page holds assets used in Unity scenes of content samples.
 
 # Images
 Cathedral  
