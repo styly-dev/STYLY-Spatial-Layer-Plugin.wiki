@@ -7,7 +7,7 @@ Very basic samples.
 
 Folder of this category: `visionOS Basic Samples/`
 
-## Bounded Volume
+## Unbounded Volume
 Bounded type of content is displayed in a limited area (width x height x thickness = 1m x 1m x 1m).
 A coaster is in the area. The red frame in the scene is not the content and just an indicator for the area boundaries.
 
