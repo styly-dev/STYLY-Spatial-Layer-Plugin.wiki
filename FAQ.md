@@ -6,6 +6,7 @@ NO. You cannot use your project as it is. If you switch rendering pipeline to UR
 
 # How can I check the app version?
 You can check the version of STYLY for Vision Pro in the "About" tab.
+
 ![IMG_0105_2](https://github.com/user-attachments/assets/63045756-f8a3-4b36-9271-f6f73c9609fa)
 
 
