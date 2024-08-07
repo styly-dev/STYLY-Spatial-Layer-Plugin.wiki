@@ -4,6 +4,11 @@ NO at this moment. You cannot use your own shader for now. We're waiting for Uni
 # Can I use my Unity project which I created for [STYLY](https://gallery.styly.cc) for non-visionOS platforms?
 NO. You cannot use your project as it is. If you switch rendering pipeline to URP, you can. However, switching to URP from other pipeline is very hard. We recommend to start from scratch (3D model files can be reused).
 
+# How can I check the app version?
+You can check the version of STYLY for Vision Pro in the "About" tab.
+![IMG_0105_2](https://github.com/user-attachments/assets/63045756-f8a3-4b36-9271-f6f73c9609fa)
+
+
 # I'm using old template with old plugin version. How can I migrate to the latest version?
 On Unity Editor, please open Package Manager (`Window` --> `Package Manager`) and update `STYLY Spatial Layer Plugin`. The samples cannot be updated by any ways. If you want to try new sample contents, please download [the latest template](https://api.github.com/repos/styly-dev/STYLY-visionOS-Plugin/zipball/).
 
