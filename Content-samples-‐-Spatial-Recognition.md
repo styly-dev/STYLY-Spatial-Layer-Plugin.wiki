@@ -1,0 +1,39 @@
+This feature empowers your content with using surroundings.
+
+Folder of this category: `Spatial Recognition/`
+
+# Real Time Meshing with Color Material
+Semi-transparent Yellow mesh of users' environment (floor, walls and physical objects) are automatically generated.
+
+Unity Scene: `Spatial Recognition/Real Time Meshing/Real Time Meshing with Color Material Sample`
+
+Can you check behavior on tools?
+| Unity Editor | visionOS simulator |
+| ---- | ---- |
+| ❌ | ❌ |
+
+Unity Pro license required: NO
+
+# Real Time Meshing Occlusion and Collider
+Transparent meshes are automatically generated and balls are rolls on floor, tables, etc.
+
+Unity Scene: `Spatial Recognition/Real Time Meshing/Real Time Meshing Occlusion and Collider Sample`
+
+Can you check behavior on tools?
+| Unity Editor | visionOS simulator |
+| ---- | ---- |
+| ❌ | ❌ |
+
+Unity Pro license required: NO
+
+# Shadow (Unity Pro required)
+A sample of casting shadow. You can learn how to cast shadows of 3D objects.
+Unity Scene: `Spatial Recognition/Shadow (Unity Pro required)/Shadow (Unity Pro required)`
+
+
+Can you check behavior on tools?
+| Unity Editor | visionOS simulator |
+| ---- | ---- |
+| ❌ | ✅ |
+
+Unity Pro license required: NO
