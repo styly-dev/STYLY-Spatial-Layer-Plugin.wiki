@@ -1,9 +1,10 @@
 This plugin has content sample scenes in `Assets/Samples-STYLY` folder. The samples are categorized as following
 
-- [Volumes](/Content-samples-%E2%80%90-Volumes)
+- [Volumes](./Content-samples-%E2%80%90-Volumes)
 - [Remote Resources](./Content-samples-%E2%80%90-Remote-Resources)
 - [Spatial Recognition](./Content-samples-%E2%80%90-Spatial-Recognition)
-- 
+- [VisualScripting](./Content-samples-%E2%80%90-VisualScripting)
+- [Interactions](./Content-samples-%E2%80%90-Interactions)
 
 Here's the list of samples
 
