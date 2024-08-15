@@ -1,4 +1,4 @@
-This plugin has content sample scenes in `Assets/Samples-STYLY` folder. The samples are categorized as following
+This plugin has content sample scenes in `Assets/Samples-STYLY` folder. The samples are categorized as following:
 
 - [Volumes](./Content-samples-%E2%80%90-Volumes)
 - [Remote Resources](./Content-samples-%E2%80%90-Remote-Resources)
