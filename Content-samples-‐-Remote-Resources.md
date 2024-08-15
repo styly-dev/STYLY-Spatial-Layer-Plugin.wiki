@@ -5,7 +5,7 @@ Folder of this category: `Remote Resources/`
 # Online VRM avatar
 Loads a sample girl avatar [VRM](https://vrm.dev/) 3D model by a URL into the content and attach an animation.
 
-Unity Scene: `External Resources/Online VRM avatar/Online VRM avatar`
+Unity Scene: `Remote Resources/Online VRM avatar/Online VRM avatar`
 
 Can you check behavior on tools?
 | Unity Editor | visionOS simulator |
@@ -29,7 +29,7 @@ Unity Pro license required: NO
 # Online JSON
 Loads a sample online [JSON](https://en.wikipedia.org/wiki/JSON) file which has list of image URLs and show the images and the titles. Please check the node graph implementation of VisualScripting for checking how to parse the JSON.
 
-Unity Scene: `External Resources/Online JSON/Online JSON`
+Unity Scene: `Remote Resources/Online JSON/Online JSON`
 
 Can you check behavior on tools?
 | Unity Editor | visionOS simulator |
@@ -41,7 +41,7 @@ Unity Pro license required: NO
 # Online Music
 Loads a sample online mp3 music file and plays it.
 
-Unity Scene: `External Resources/Online Music/Online Music`
+Unity Scene: `Remote Resources/Online Music/Online Music`
 
 Can you check behavior on tools?
 | Unity Editor | visionOS simulator |
@@ -53,7 +53,7 @@ Unity Pro license required: NO
 # Online Video
 Loads a sample online mp4 video file and plays it.
 
-Unity Scene: `External Resources/Online Video/Online Video`
+Unity Scene: `Remote Resources/Online Video/Online Video`
 
 Can you check behavior on tools?
 | Unity Editor | visionOS simulator |
