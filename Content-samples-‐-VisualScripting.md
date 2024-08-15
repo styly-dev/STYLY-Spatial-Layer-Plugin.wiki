@@ -10,6 +10,8 @@ Can you check behavior on tools?
 | ---- | ---- |
 | ✅ | ✅ |
 
+Unity Pro license required: NO
+
 
 # Custom Events
 A sample for sending and receiving custom events.
@@ -21,6 +23,8 @@ Can you check behavior on tools?
 | ---- | ---- |
 | ✅ | ✅ |
 
+Unity Pro license required: NO
+
 # Logging For Debug
 A sample for logging for debug purpose on Unity Editor.
 
@@ -30,6 +34,8 @@ Can you check behavior on tools?
 | Unity Editor | visionOS simulator |
 | ---- | ---- |
 | ✅ | ❌ |
+
+Unity Pro license required: NO
 
 
 # Material Change After 3 Sec
@@ -42,6 +48,8 @@ Can you check behavior on tools?
 | ---- | ---- |
 | ✅ | ✅ |
 
+Unity Pro license required: NO
+
 # Material Parameter Change After 3 Sec
 A sample for changing a material parameter of a material of a GameObject (MeshRenderer).
 
@@ -51,6 +59,8 @@ Can you check behavior on tools?
 | Unity Editor | visionOS simulator |
 | ---- | ---- |
 | ✅ | ✅ |
+
+Unity Pro license required: NO
 
 # Move After 3 Sec
 A sample for changing the position of a GameObject.
@@ -62,6 +72,8 @@ Can you check behavior on tools?
 | ---- | ---- |
 | ✅ | ✅ |
 
+Unity Pro license required: NO
+
 # OnUpdate
 A sample for using Update() lifecycle callback in VisualScripting.
 
@@ -71,3 +83,5 @@ Can you check behavior on tools?
 | Unity Editor | visionOS simulator |
 | ---- | ---- |
 | ✅ | ✅ |
+
+Unity Pro license required: NO
