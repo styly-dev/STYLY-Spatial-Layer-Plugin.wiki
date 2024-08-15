@@ -1,3 +1,11 @@
+# v1.1.3 - Aug 15th, 2024
+- Fixed an issue that the glTF package creates two duplicated GameObjects when it loads 3D models.
+- Fixed an issue of content cache. Now re-uploading .styly file on the web UI takes effects on app.
+
+# v1.1.2 - Aug 6th, 2024
+- Some bug fixes.
+- PolySpatial version update to 1.3.1
+
 # v1.1.1 - July 19th, 2024
 ## Notes
 - Introduced some bug fixes.
