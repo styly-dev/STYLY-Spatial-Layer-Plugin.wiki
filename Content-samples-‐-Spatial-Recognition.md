@@ -36,4 +36,4 @@ Can you check behavior on tools?
 | ---- | ---- |
 | ❌ | ✅ |
 
-Unity Pro license required: NO
+Unity Pro license required: YES
