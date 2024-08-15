@@ -3,7 +3,7 @@ This plugin has content sample scenes in `Assets/Samples-STYLY` folder.
 Here's the list of samples
 
 | Category | Name | Unity Pro required |
-| ---- | ---- | ---- | ---- |
+| ---- | ---- | ---- |
 | Volumes | Bounded | NO |
 | Volumes | Unounded | NO |
 | Spatial Recognition | Real Time Meshing with Color Material | NO |
