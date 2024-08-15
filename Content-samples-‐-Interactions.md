@@ -1,0 +1,26 @@
+Samples for use of hand tracking features.
+Folder of this category: `Interactions/`
+
+# Head and Hand tracker
+A sample to attach objects to head and hands. Simple cubes and spheres will be on your hands and heads when you upload the sample content.
+
+Unity Scene: `Interactions/Head and Hand tracker/Head and Hand tracker Sample`
+
+Can you check behavior on tools?
+| Unity Editor | visionOS simulator |
+| ---- | ---- |
+| ❌ | ❌ |
+
+Unity Pro license required: NO
+
+# Object interaction
+A sample to interact with virtual objects. You can grab and scale cubes.
+
+Unity Scene: `Interactions/Object Interaction/Object Interaction`
+
+Can you check behavior on tools?
+| Unity Editor | visionOS simulator |
+| ---- | ---- |
+| ❌ | ❌ |
+
+Unity Pro license required: NO
