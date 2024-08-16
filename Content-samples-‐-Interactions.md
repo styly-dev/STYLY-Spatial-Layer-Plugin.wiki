@@ -13,8 +13,8 @@ Can you check behavior on tools?
 
 Unity Pro license required: NO
 
-# Object interaction
-A sample to interact with virtual objects. You can grab and scale cubes.
+# Object Interaction
+A sample to interact with virtual objects. You can grab and scale cubes in this sample.
 
 Unity Scene: `Interactions/Object Interaction/Object Interaction`
 
@@ -24,3 +24,15 @@ Can you check behavior on tools?
 | ❌ | ❌ |
 
 Unity Pro license required: NO
+
+# Object Interaction Hover Effect (Unity Pro required)
+This is the same as Object interaction but with hover effects.
+
+Unity Scene: `Interactions/Object Interaction/Object Interaction Hover Effect`
+
+Can you check behavior on tools?
+| Unity Editor | visionOS simulator |
+| ---- | ---- |
+| ❌ | ❌ |
+
+Unity Pro license required: YES
