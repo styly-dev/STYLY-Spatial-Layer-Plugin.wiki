@@ -24,6 +24,7 @@ Here's the list of samples
 | Interactions | Object interaction | NO |
 | Interactions | Object interaction advanced | YES |
 | VisualScripting | Audio Control | NO |
+| VisualScripting | Collision Detection | NO |
 | VisualScripting | Custom Events | NO |
 | VisualScripting | Logging For Debug | NO |
 | VisualScripting | Material Change After 3 Sec | NO |
