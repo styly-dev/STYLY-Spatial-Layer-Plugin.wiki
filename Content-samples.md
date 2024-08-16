@@ -5,6 +5,7 @@ This plugin has content sample scenes in `Assets/Samples-STYLY` folder. The samp
 - [Spatial Recognition](./Content-samples-%E2%80%90-Spatial-Recognition)
 - [VisualScripting](./Content-samples-%E2%80%90-VisualScripting)
 - [Interactions](./Content-samples-%E2%80%90-Interactions)
+- [Showcase](./Content-samples-%E2%80%90-Showcase)
 
 Here's the list of samples
 
@@ -31,3 +32,11 @@ Here's the list of samples
 | VisualScripting | Material Parameter Change After 3 Sec | NO |
 | VisualScripting | Move After 3 Sec | NO |
 | VisualScripting | OnUpdate | NO |
+| Showcase | LogoAnimation | NO |
+| Showcase | PBR Materials | NO |
+
+Also, other samples are available in external repositories.
+
+| Name | Repo |
+| ---- | ---- |
+| OSC | [styly-dev/OSC-Sample_STYLY-for-VisionPro](https://github.com/styly-dev/OSC-Sample_STYLY-for-VisionPro)
