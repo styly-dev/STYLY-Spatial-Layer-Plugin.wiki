@@ -12,6 +12,15 @@ Can you check behavior on tools?
 
 Unity Pro license required: NO
 
+# Collision Detection
+A sample for detecting collision and execute logic based on where the collision occurred.
+
+Unity Scene: `VisualScripting/Collision Detection/Collision Detection`
+
+Can you check behavior on tools?
+| Unity Editor | visionOS simulator |
+| ---- | ---- |
+| ✅ | ✅ |
 
 # Custom Events
 A sample for sending and receiving custom events.
