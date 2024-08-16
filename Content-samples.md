@@ -22,7 +22,7 @@ Here's the list of samples
 | Remote Resources | Online Video | NO |
 | Interactions | Head and Hand tracker | NO |
 | Interactions | Object interaction | NO |
-| Interactions | Object interaction advanced | YES |
+| Interactions | Object interaction Hover effect | YES |
 | VisualScripting | Audio Control | NO |
 | VisualScripting | Collision Detection | NO |
 | VisualScripting | Custom Events | NO |
