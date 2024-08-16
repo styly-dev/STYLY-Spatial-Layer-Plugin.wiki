@@ -22,6 +22,8 @@ Can you check behavior on tools?
 | ---- | ---- |
 | ✅ | ✅ |
 
+Unity Pro license required: NO
+
 # Custom Events
 A sample for sending and receiving custom events.
 
