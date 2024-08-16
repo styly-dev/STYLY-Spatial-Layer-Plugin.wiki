@@ -1,3 +1,26 @@
 This category contains sample as showcase content. You may not use the graphs, materials or settings in the samples. However, you can use it as references to know what you can do.
 
 # Logo Animation
+3D motion graphic sample. STYLY logo animates.
+
+Unity Scene: `Showcase/LogoAnimation/LogoAnimation`
+
+Can you check behavior on tools?
+| Unity Editor | visionOS simulator |
+| ---- | ---- |
+| ✅ | ✅ |
+
+Unity Pro license required: NO
+
+
+# PBR Materials
+PBR material samples. You can pick a material and check the parameter values as references.
+
+Unity Scene: `Showcase/PBR Materials/PBR Materials`
+
+Can you check behavior on tools?
+| Unity Editor | visionOS simulator |
+| ---- | ---- |
+| ✅ | ✅ |
+
+Unity Pro license required: NO
