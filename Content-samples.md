@@ -24,6 +24,7 @@ Here's the list of samples
 | Interactions | Head and Hand tracker | NO |
 | Interactions | Object interaction | NO |
 | Interactions | Object interaction Hover effect | YES |
+| Interactions | Puzzle | NO |
 | VisualScripting | Audio Control | NO |
 | VisualScripting | Collision Detection | NO |
 | VisualScripting | Custom Events | NO |
