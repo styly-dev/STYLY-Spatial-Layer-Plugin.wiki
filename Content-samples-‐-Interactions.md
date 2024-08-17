@@ -36,3 +36,15 @@ Can you check behavior on tools?
 | ❌ | ❌ |
 
 Unity Pro license required: YES
+
+# Puzzle
+This sample demonstrates snapping objects to a expected position.
+
+Unity Scene: `Interactions/Puzzle/Puzzle`
+
+Can you check behavior on tools?
+| Unity Editor | visionOS simulator |
+| ---- | ---- |
+| ❌ | ❌ |
+
+Unity Pro license required: NO
