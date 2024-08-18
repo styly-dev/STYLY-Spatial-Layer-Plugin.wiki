@@ -22,8 +22,9 @@ Here's the list of samples
 | Remote Resources | Online Music | NO |
 | Remote Resources | Online Video | NO |
 | Interactions | Head and Hand tracker | NO |
-| Interactions | Object interaction | NO |
-| Interactions | Object interaction Hover effect | YES |
+| Interactions | Object Interaction | NO |
+| Interactions | Object Interaction Hover effect | YES |
+| Interactions | Poke Interaction | NO |
 | Interactions | Puzzle | NO |
 | VisualScripting | Audio Control | NO |
 | VisualScripting | Collision Detection | NO |
