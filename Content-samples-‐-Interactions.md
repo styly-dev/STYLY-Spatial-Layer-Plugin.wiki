@@ -37,6 +37,18 @@ Can you check behavior on tools?
 
 Unity Pro license required: YES
 
+# Poke Interaction
+This sample demonstrates poke interaction for a button.
+
+Unity Scene: `Interactions/Poke Interaction/Poke Interaction`
+
+Can you check behavior on tools?
+| Unity Editor | visionOS simulator |
+| ---- | ---- |
+| ❌ | ❌ |
+
+Unity Pro license required: NO
+
 # Puzzle
 This sample demonstrates snapping objects to a expected position.
 
