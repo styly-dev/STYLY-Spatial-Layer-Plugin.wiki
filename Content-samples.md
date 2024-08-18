@@ -60,7 +60,7 @@ You have two options.
 
 ### Basic naming rules
 
-- Names MUST be in words which first letter MUST be a capital letter (a.k.a Spatial Computing).
+- Names MUST be in words which first letter is a capital letter (a.k.a Spatial Computing).
 - Try to name with noun not verbs nor adjectives.
 
 BAD ❌
