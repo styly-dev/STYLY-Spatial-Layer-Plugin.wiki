@@ -42,7 +42,7 @@ Also, other samples are available in external repositories.
 | Name | Repo |
 | ---- | ---- |
 | OSC | [styly-dev/OSC-Sample_STYLY-for-VisionPro](https://github.com/styly-dev/OSC-Sample_STYLY-for-VisionPro) |
-| Animated Character | [styly-dev/AnimationSampleForVisionPro](https://github.com/styly-dev/AnimationSampleForVisionPro) |
+| Animated Character | [styly-dev/AnimatedCharacter_STYLY-for-VisionPro](https://github.com/styly-dev/AnimatedCharacter_STYLY-for-VisionPro) |
 
 
 # Contribution
