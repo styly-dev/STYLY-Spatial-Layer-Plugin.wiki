@@ -19,7 +19,7 @@ On Unity Editor, please open Package Manager (`Window` --> `Package Manager`) an
 Currently we do not have file size limit for uploading. However, we strongly recommend to create content within 100MB.
 
 # Can I use Alembic files?
-NO. Sorry.
+NO at this moment.
 
 # Can I include audio files in `.styly` file?
 Yes. You can include audio files as AudioClips.
