@@ -21,7 +21,7 @@ Unity Scene: `Interactions/Object Interaction/Object Interaction`
 Can you check behavior on tools?
 | Unity Editor | visionOS simulator |
 | ---- | ---- |
-| ❌ | ❌ |
+| ❌ | ✅（with limitations） |
 
 Unity Pro license required: NO
 
@@ -33,7 +33,7 @@ Unity Scene: `Interactions/Object Interaction/Object Interaction Hover Effect`
 Can you check behavior on tools?
 | Unity Editor | visionOS simulator |
 | ---- | ---- |
-| ❌ | ❌ |
+| ❌ | ✅（with limitations） |
 
 Unity Pro license required: YES
 
@@ -45,7 +45,7 @@ Unity Scene: `Interactions/Poke Interaction/Poke Interaction`
 Can you check behavior on tools?
 | Unity Editor | visionOS simulator |
 | ---- | ---- |
-| ❌ | ❌ |
+| ❌ | ✅（with limitations） |
 
 Unity Pro license required: NO
 
@@ -57,6 +57,6 @@ Unity Scene: `Interactions/Puzzle/Puzzle`
 Can you check behavior on tools?
 | Unity Editor | visionOS simulator |
 | ---- | ---- |
-| ❌ | ❌ |
+| ❌ | ✅ |
 
 Unity Pro license required: NO
