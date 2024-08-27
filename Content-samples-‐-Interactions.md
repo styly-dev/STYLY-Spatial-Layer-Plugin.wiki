@@ -45,7 +45,7 @@ Unity Scene: `Interactions/Poke Interaction/Poke Interaction`
 Can you check behavior on tools?
 | Unity Editor | visionOS simulator |
 | ---- | ---- |
-| ❌ | ✅（with limitations） |
+| ❌ | ✅ |
 
 Unity Pro license required: NO
 
