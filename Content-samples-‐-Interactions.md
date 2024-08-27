@@ -49,6 +49,18 @@ Can you check behavior on tools?
 
 Unity Pro license required: NO
 
+# Select Interaction
+This sample demonstrates simple select interaction for buttons.
+
+Unity Scene: `Interactions/Select Interaction/Select Interaction`
+
+Can you check behavior on tools?
+| Unity Editor | visionOS simulator |
+| ---- | ---- |
+| ❌ | ✅ |
+
+Unity Pro license required: NO
+
 # Puzzle
 This sample demonstrates snapping objects to a expected position.
 
