@@ -37,10 +37,10 @@ Can you check behavior on tools?
 
 Unity Pro license required: YES
 
-# Poke Interaction
-This sample demonstrates poke interaction for a button.
+# Select Interaction
+This sample demonstrates simple select interaction for buttons. You can toggle the button states by tapping.
 
-Unity Scene: `Interactions/Poke Interaction/Poke Interaction`
+Unity Scene: `Interactions/Select Interaction/Select Interaction`
 
 Can you check behavior on tools?
 | Unity Editor | visionOS simulator |
@@ -49,10 +49,10 @@ Can you check behavior on tools?
 
 Unity Pro license required: NO
 
-# Select Interaction
-This sample demonstrates simple select interaction for buttons.
+# Poke Interaction
+This sample demonstrates poke interaction for a button. You can toggle the button state by poking and tapping.
 
-Unity Scene: `Interactions/Select Interaction/Select Interaction`
+Unity Scene: `Interactions/Poke Interaction/Poke Interaction`
 
 Can you check behavior on tools?
 | Unity Editor | visionOS simulator |
