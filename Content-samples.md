@@ -25,6 +25,7 @@ Here's the list of samples
 | Interactions | Object Interaction | NO |
 | Interactions | Object Interaction Hover effect | YES |
 | Interactions | Poke Interaction | NO |
+| Interactions | Select Interaction | NO |
 | Interactions | Puzzle | NO |
 | VisualScripting | Audio Control | NO |
 | VisualScripting | Collision Detection | NO |
