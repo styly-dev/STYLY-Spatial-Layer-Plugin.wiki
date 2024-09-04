@@ -27,6 +27,7 @@ Here's the list of samples
 | Interactions | Poke Interaction | NO |
 | Interactions | Select Interaction | NO |
 | Interactions | Puzzle | NO |
+| Interactions | Movement Area Restriction | YES |
 | VisualScripting | Audio Control | NO |
 | VisualScripting | Collision Detection | NO |
 | VisualScripting | Custom Events | NO |
