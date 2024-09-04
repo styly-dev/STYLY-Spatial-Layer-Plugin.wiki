@@ -72,3 +72,15 @@ Can you check behavior on tools?
 | ❌ | ✅ |
 
 Unity Pro license required: NO
+
+# Movement Area Restriction
+This sample demonstrates restricting the area of movement for grabbing.
+
+Unity Scene: `Interactions/Movement Area Restriction/Movement Area Restriction`
+
+Can you check behavior on tools?
+| Unity Editor | visionOS simulator |
+| ---- | ---- |
+| ❌ | ✅ |
+
+Unity Pro license required: YES
