@@ -97,7 +97,7 @@ Can you check behavior on tools?
 
 Unity Pro license required: NO
 
-# Movement Area Restriction
+# Movement Area Restriction (Unity Pro required)
 This sample demonstrates restricting the area of movement for grabbing.
 
 Unity Scene: `Interactions/Movement Area Restriction/Movement Area Restriction`
