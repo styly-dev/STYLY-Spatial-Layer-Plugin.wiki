@@ -24,6 +24,8 @@ Here's the list of samples
 | Interactions | Head and Hand tracker | NO |
 | Interactions | Object Interaction | NO |
 | Interactions | Object Interaction Hover effect | YES |
+| Interactions | Constrained Movement | NO |
+| Interactions | Constrained Rotation | NO |
 | Interactions | Poke Interaction | NO |
 | Interactions | Select Interaction | NO |
 | Interactions | Puzzle | NO |
