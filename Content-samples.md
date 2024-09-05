@@ -22,8 +22,8 @@ Here's the list of samples
 | Remote Resources | Online Music | NO |
 | Remote Resources | Online Video | NO |
 | Interactions | Head and Hand tracker | NO |
-| Interactions | Object Interaction | NO |
-| Interactions | Object Interaction Hover effect | YES |
+| Interactions | Grab Interaction | NO |
+| Interactions | Grab Interaction Hover effect | YES |
 | Interactions | Constrained Movement | NO |
 | Interactions | Constrained Rotation | NO |
 | Interactions | Poke Interaction | NO |
