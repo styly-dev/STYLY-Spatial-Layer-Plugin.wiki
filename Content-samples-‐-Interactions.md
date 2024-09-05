@@ -61,6 +61,30 @@ Can you check behavior on tools?
 
 Unity Pro license required: NO
 
+# Constrained Movement
+This sample demonstrates how to constrain movement of objects. Please refer this if you want to let objects to move along specific axes.
+
+Unity Scene: `Interactions/Constrained Movement/Constrained Movement`
+
+Can you check behavior on tools?
+| Unity Editor | visionOS simulator |
+| ---- | ---- |
+| ❌ | ✅ |
+
+Unity Pro license required: NO
+
+# Constrained Rotation
+This sample demonstrates how to constrain rotation of objects. Please refer this if you want to let objects to rotate around specific axes.
+
+Unity Scene: `Interactions/Constrained Rotation/Constrained Rotation`
+
+Can you check behavior on tools?
+| Unity Editor | visionOS simulator |
+| ---- | ---- |
+| ❌ | ✅ |
+
+Unity Pro license required: NO
+
 # Puzzle
 This sample demonstrates snapping objects to a expected position.
 
