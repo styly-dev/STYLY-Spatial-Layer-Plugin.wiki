@@ -13,6 +13,18 @@ Can you check behavior on tools?
 
 Unity Pro license required: NO
 
+# Hand Gesture
+This sample demonstrates how to make reactive objects for hand gestures.
+
+Unity Scene: `Interactions/Hand Gesture/Hand Gesture`
+
+Can you check behavior on tools?
+| Unity Editor | visionOS simulator |
+| ---- | ---- |
+| ❌ | ❌ |
+
+Unity Pro license required: NO
+
 # Grab Interaction
 A sample to interact with objects by grab. You can grab and scale cubes in this sample.
 
