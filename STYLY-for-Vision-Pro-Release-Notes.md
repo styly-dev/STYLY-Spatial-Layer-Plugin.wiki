@@ -1,3 +1,7 @@
+# v1.1.4 - Sep 6th, 2024
+- Added hand gesture functionality
+- Removed frame of 3D model for the Bounded Volume
+
 # v1.1.3 - Aug 15th, 2024
 - Fixed an issue that the glTF package creates two duplicated GameObjects when it loads 3D models.
 - Fixed an issue of content cache. Now re-uploading .styly file on the web UI takes effects on app.
