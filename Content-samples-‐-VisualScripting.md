@@ -102,6 +102,8 @@ This sample demonstrates how to parse a CSV data and use it for a content.
 
 Unity Scene: `VisualScripting/CSV Handling/CSV Handling`
 
+[Try in app](https://spatial-layer.styly.cc/content/002ce787-6f67-418f-9897-473efe799abd)
+
 Can you check behavior on tools?
 | Unity Editor | visionOS simulator |
 | ---- | ---- |
@@ -114,6 +116,8 @@ Unity Pro license required: NO
 This sample demonstrates how to get current date and time and do math with it.
 
 Unity Scene: `VisualScripting/DateTime/DateTime`
+
+[Try in app](https://spatial-layer.styly.cc/content/333e2eeb-30ff-4cb6-b52d-e5fb343a4c7e)
 
 Can you check behavior on tools?
 | Unity Editor | visionOS simulator |
