@@ -39,6 +39,8 @@ Here's the list of samples
 | VisualScripting | Material Parameter Change After 3 Sec | NO |
 | VisualScripting | Move After 3 Sec | NO |
 | VisualScripting | OnUpdate | NO |
+| VisualScripting | CSV Handling | NO |
+| VisualScripting | DateTime | NO |
 | Showcase | LogoAnimation | NO |
 | Showcase | PBR Materials | NO |
 
