@@ -96,3 +96,28 @@ Can you check behavior on tools?
 | ✅ | ✅ |
 
 Unity Pro license required: NO
+
+# CSV Handling
+This sample demonstrates how to parse a CSV data and use it for a content.
+
+Unity Scene: `VisualScripting/CSV Handling/CSV Handling`
+
+Can you check behavior on tools?
+| Unity Editor | visionOS simulator |
+| ---- | ---- |
+| ✅ | ✅ |
+
+Unity Pro license required: NO
+
+
+# DateTime
+This sample demonstrates how to get current date and time and do math with it.
+
+Unity Scene: `VisualScripting/DateTime/DateTime`
+
+Can you check behavior on tools?
+| Unity Editor | visionOS simulator |
+| ---- | ---- |
+| ✅ | ✅ |
+
+Unity Pro license required: NO
