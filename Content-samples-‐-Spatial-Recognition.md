@@ -17,6 +17,8 @@ Unity Pro license required: NO
 # Real Time Meshing Occlusion and Collider
 Transparent meshes are automatically generated and balls are rolls on floor, tables, etc.
 
+https://github.com/user-attachments/assets/a1fbd6c9-e345-4fe0-b528-24b2793dd8da
+
 Unity Scene: `Spatial Recognition/Real Time Meshing/Real Time Meshing Occlusion and Collider Sample`
 
 Can you check behavior on tools?
