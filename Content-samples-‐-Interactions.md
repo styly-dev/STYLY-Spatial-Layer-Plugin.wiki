@@ -72,6 +72,8 @@ This sample demonstrates poke interaction for a button. You can toggle the butto
 
 Unity Scene: `Interactions/Poke Interaction/Poke Interaction`
 
+[Try in app](https://spatial-layer.styly.cc/content/f805fbd9-d5b2-4334-a3a5-894bb35932d8)
+
 Can you check behavior on tools?
 | Unity Editor | visionOS simulator |
 | ---- | ---- |
