@@ -86,6 +86,9 @@ Unity Pro license required: NO
 # Constrained Movement
 This sample demonstrates how to constrain movement of objects. Please refer this if you want to let objects to move along specific axes.
 
+https://github.com/user-attachments/assets/a0c8e0a3-e6d9-4655-97d6-4cac51aa4999
+
+
 Unity Scene: `Interactions/Constrained Movement/Constrained Movement`
 
 [Try in app](https://spatial-layer.styly.cc/content/3f6ebead-4c3c-4305-985b-3b5eec57ee0d)
