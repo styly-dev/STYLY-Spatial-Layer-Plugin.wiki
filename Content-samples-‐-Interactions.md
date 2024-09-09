@@ -4,9 +4,6 @@ Folder of this category: `Interactions/`
 # Head and Hand tracker
 A sample to attach objects to head and hands. Simple cubes and spheres will be on your hands and heads when you upload the sample content.
 
-https://github.com/user-attachments/assets/6db49bdc-920f-480c-b745-4ac9839011e8
-
-
 Unity Scene: `Interactions/Head and Hand tracker/Head and Hand tracker Sample`
 
 Can you check behavior on tools?
@@ -18,6 +15,8 @@ Unity Pro license required: NO
 
 # Hand Gesture
 This sample demonstrates how to make reactive objects for hand gestures.
+
+https://github.com/user-attachments/assets/6db49bdc-920f-480c-b745-4ac9839011e8
 
 Unity Scene: `Interactions/Hand Gesture/Hand Gesture`
 
@@ -32,6 +31,8 @@ Unity Pro license required: NO
 
 # Grab Interaction
 A sample to interact with objects by grab. You can grab and scale cubes in this sample.
+
+https://github.com/user-attachments/assets/9ff843e1-07ff-439f-9673-b82d5b7f1f19
 
 Unity Scene: `Interactions/Grab Interaction/Grab Interaction`
 
@@ -91,6 +92,7 @@ This sample demonstrates how to constrain movement of objects. Please refer this
 
 https://github.com/user-attachments/assets/a0c8e0a3-e6d9-4655-97d6-4cac51aa4999
 
+https://github.com/user-attachments/assets/358e21e5-13e3-4371-9f02-b2462d40f667
 
 Unity Scene: `Interactions/Constrained Movement/Constrained Movement`
 
@@ -105,6 +107,8 @@ Unity Pro license required: NO
 
 # Constrained Rotation
 This sample demonstrates how to constrain rotation of objects. Please refer this if you want to let objects to rotate around specific axes.
+
+https://github.com/user-attachments/assets/80fdb8c8-645d-4012-a75c-25d1342dba9e
 
 Unity Scene: `Interactions/Constrained Rotation/Constrained Rotation`
 
