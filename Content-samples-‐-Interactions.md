@@ -62,6 +62,8 @@ Unity Pro license required: YES
 # Select Interaction
 This sample demonstrates simple select interaction for buttons. You can toggle the button states by tapping.
 
+https://github.com/user-attachments/assets/18eaa288-e76e-42a3-a50b-71e151d98874
+
 Unity Scene: `Interactions/Select Interaction/Select Interaction`
 
 [Try in app](https://spatial-layer.styly.cc/content/03d43211-cd22-4eb8-9791-b4c52825f69d)
@@ -75,6 +77,8 @@ Unity Pro license required: NO
 
 # Poke Interaction
 This sample demonstrates poke interaction for a button. You can toggle the button state by poking and tapping.
+
+https://github.com/user-attachments/assets/909c32aa-b467-49a6-96db-31355f25fef3
 
 Unity Scene: `Interactions/Poke Interaction/Poke Interaction`
 
@@ -124,6 +128,8 @@ Unity Pro license required: NO
 # Puzzle
 This sample demonstrates snapping objects to a expected position.
 
+https://github.com/user-attachments/assets/62b478f2-83af-4e47-a536-13f35742e553
+
 Unity Scene: `Interactions/Puzzle/Puzzle`
 
 [Try in app](https://spatial-layer.styly.cc/content/012fe967-edc5-4139-86bf-91c8d3d03ee2)
@@ -137,6 +143,8 @@ Unity Pro license required: NO
 
 # Movement Area Restriction (Unity Pro required)
 This sample demonstrates restricting the area of movement for grabbing.
+
+https://github.com/user-attachments/assets/4eff9bee-5712-480d-87d0-0c083105479f
 
 Unity Scene: `Interactions/Movement Area Restriction/Movement Area Restriction`
 
