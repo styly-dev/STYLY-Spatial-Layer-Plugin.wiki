@@ -60,6 +60,8 @@ This sample demonstrates simple select interaction for buttons. You can toggle t
 
 Unity Scene: `Interactions/Select Interaction/Select Interaction`
 
+[Try in app](https://spatial-layer.styly.cc/content/03d43211-cd22-4eb8-9791-b4c52825f69d)
+
 Can you check behavior on tools?
 | Unity Editor | visionOS simulator |
 | ---- | ---- |
