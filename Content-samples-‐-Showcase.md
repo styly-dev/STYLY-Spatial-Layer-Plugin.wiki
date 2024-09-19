@@ -16,6 +16,8 @@ Unity Pro license required: NO
 # PBR Materials
 PBR material samples. You can pick a material and check the parameter values as references.
 
+https://github.com/user-attachments/assets/23b314f2-908f-4fd6-ba14-0bceab338fde
+
 Unity Scene: `Showcase/PBR Materials/PBR Materials`
 
 Can you check behavior on tools?
@@ -23,4 +25,4 @@ Can you check behavior on tools?
 | ---- | ---- |
 | ✅ | ✅ |
 
-Unity Pro license required: NO
+
