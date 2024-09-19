@@ -3,8 +3,6 @@ This category is for learning VisualScripting fundamentals.
 # Audio Control
 A sample for playing and stoping a music.
 
-https://github.com/user-attachments/assets/fb47457a-2e50-45d7-a873-bc85ef73020b
-
 Unity Scene: `VisualScripting/Audio Control/Audio Control`
 
 Can you check behavior on tools?
@@ -16,6 +14,8 @@ Unity Pro license required: NO
 
 # Collision Detection
 A sample for detecting collision and execute logic based on where the collision occurred.
+
+https://github.com/user-attachments/assets/fb47457a-2e50-45d7-a873-bc85ef73020b
 
 Unity Scene: `VisualScripting/Collision Detection/Collision Detection`
 
