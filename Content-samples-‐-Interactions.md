@@ -156,16 +156,3 @@ Can you check behavior on tools?
 | ❌ | ✅ |
 
 Unity Pro license required: YES
-
-# PBR Materials
-This sample demonstrates the different materials that can be used in the VisionPro
-
-https://github.com/user-attachments/assets/23b314f2-908f-4fd6-ba14-0bceab338fde
-
-Unity Scene: `Showcase/PBR Materials`
-
-Can you check behavior on tools?
-| Unity Editor | visionOS simulator |
-| ---- | ---- |
-| ✅ | ✅ |
-
