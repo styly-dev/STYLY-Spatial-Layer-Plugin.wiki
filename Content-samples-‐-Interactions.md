@@ -4,6 +4,8 @@ Folder of this category: `Interactions/`
 # Head and Hand tracker
 A sample to attach objects to head and hands. Simple cubes and spheres will be on your hands and heads when you upload the sample content.
 
+Uploading HandAndHeadTracking.MP4…
+
 Unity Scene: `Interactions/Head and Hand tracker/Head and Hand tracker Sample`
 
 Can you check behavior on tools?
@@ -154,3 +156,16 @@ Can you check behavior on tools?
 | ❌ | ✅ |
 
 Unity Pro license required: YES
+
+# PBR Materials
+This sample demonstrates the different materials that can be used in the VisionPro
+
+https://github.com/user-attachments/assets/23b314f2-908f-4fd6-ba14-0bceab338fde
+
+Unity Scene: `Showcase/PBR Materials`
+
+Can you check behavior on tools?
+| Unity Editor | visionOS simulator |
+| ---- | ---- |
+| ✅ | ✅ |
+
