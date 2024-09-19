@@ -1,3 +1,7 @@
+# v1.1.5 - Sep 19th, 2024
+- Microphone input support
+- PolySpatial version update to 1.3.9
+
 # v1.1.4 - Sep 6th, 2024
 - Added hand gesture functionality
 - Removed frame of 3D model for the Bounded Volume
