@@ -45,6 +45,8 @@ This sample demonstrates how to detect planes in physical space.
 
 Unity Scene: `Spatial Recognition/Plane Detection/Plane Detection Basic`
 
+[Try in app](https://spatial-layer.styly.cc/content/256c2eb6-4ad6-4c9a-a7ac-c3302db04fdc)
+
 Can you check behavior on tools?
 | Unity Editor | visionOS simulator |
 | ---- | ---- |
@@ -56,6 +58,8 @@ Unity Pro license required: NO
 This sample demonstrates how to detect planes and assign colors to them depending on their category.
 
 Unity Scene: `Spatial Recognition/Plane Detection/Plane Detection with Colors`
+
+[Try in app](https://spatial-layer.styly.cc/content/050c596f-0b99-44b1-9017-5b243c0872e4)
 
 Can you check behavior on tools?
 | Unity Editor | visionOS simulator |
