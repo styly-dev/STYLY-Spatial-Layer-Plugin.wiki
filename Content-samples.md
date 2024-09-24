@@ -16,6 +16,8 @@ Here's the list of samples
 | Spatial Recognition | Real Time Meshing with Color Material | NO |
 | Spatial Recognition | Real Time Meshing Occlusion and Collider | NO |
 | Spatial Recognition | Shadow | YES |
+| Spatial Recognition | Plane Detection Basic | NO |
+| Spatial Recognition | Plane Detection with Colors | NO |
 | Remote Resources | Online VRM avatar | NO |
 | Remote Resources | Online 3D model | NO |
 | Remote Resources | Online JSON | NO |
