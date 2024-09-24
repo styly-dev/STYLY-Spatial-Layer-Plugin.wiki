@@ -91,3 +91,9 @@ You may have some exceptions for connection words. If you have long name and you
 
 ### Documentation
 Please add user-friendly document as README.md in your content sample folder. If your sample is using VisualScripting graphs, sticky notes in the graphs are appreciated too.
+
+* README *
+Please include the overview of your sample and the details of how it works. You may want to mention names of GameObjects, Components attached to the objects and the parameter values.
+
+* VisualScripting *
+Please consider to add sticky notes around important nodes which directly contributes to realize features that you are demonstrating as a sample.
