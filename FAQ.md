@@ -3,7 +3,7 @@
 Bounded: Your content is shown in 1 x 1 x 1m box. Please include all objects in the box.
 Unbounded: The content will be shown 1m ahead from Vision Pro users. User will be at (x, y, z) = (0, 0, -1) relative to the prefab.
 
-* Please note that Position / Rotation / Scale values set to the prefab is reflected in the space. If you do not want to do math, please use 
+Please note that Position / Rotation / Scale values set to the prefab is reflected in the space. If you do not want to do math, please use 
 - Position: (0, 0, 0)
 - Rotation: (0, 0, 0)
 - Scale: (1, 1, 1)
