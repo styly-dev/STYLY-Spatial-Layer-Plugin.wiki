@@ -33,8 +33,8 @@ Currently we do not have file size limit for uploading. However, we strongly rec
 # Can I use Alembic files?
 NO at this moment.
 
-# Can I include audio files in `.styly` file?
+# Can I include AUDIO files in `.styly` file?
 Yes. You can include audio files as AudioClips.
 
-# Can I include video files in `.styly` file?
+# Can I include VIDEO files in `.styly` file?
 No at this moment. Please upload your videos to a server and refer by URLs.
