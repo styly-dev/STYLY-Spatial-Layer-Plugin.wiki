@@ -88,3 +88,6 @@ You may have some exceptions for connection words. If you have long name and you
 ### Scene structure
 - Please keep only one GameObject which should be uploaded as a Prefab in a scene.
 - Please name GameObjects to upload to STYLY with "(Upload as Prefab)" Suffix to let users of this template know which GameObjects to make into Prefabs and upload STYLY.
+
+### Documentation
+Please add user-friendly document as README.md in your content sample folder. If your sample is using VisualScripting graphs, sticky notes in the graphs are appreciated too.
