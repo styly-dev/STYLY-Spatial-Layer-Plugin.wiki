@@ -39,3 +39,27 @@ Can you check behavior on tools?
 | ❌ | ✅ |
 
 Unity Pro license required: YES
+
+# Plane Detection Basic
+This sample demonstrates how to detect planes in physical space.
+
+Unity Scene: `Spatial Recognition/Plane Detection/Plane Detection Basic`
+
+Can you check behavior on tools?
+| Unity Editor | visionOS simulator |
+| ---- | ---- |
+| ❌ | ❌ |
+
+Unity Pro license required: NO
+
+# Plane Detection with Colors
+This sample demonstrates how to detect planes and assign colors to them depending on their category.
+
+Unity Scene: `Spatial Recognition/Plane Detection/Plane Detection with Colors`
+
+Can you check behavior on tools?
+| Unity Editor | visionOS simulator |
+| ---- | ---- |
+| ❌ | ❌ |
+
+Unity Pro license required: NO
