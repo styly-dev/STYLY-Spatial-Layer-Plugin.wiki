@@ -19,3 +19,4 @@ Please do not include "For Vision Pro" or "For visionOS" in your content title s
 - If our application is upgraded in the future and your content no longer works, it may be withdrawn from the list.
 - We may ask questions about the content, so please provide us with your contact email address.
 - We may not list contents which require additional devices such as gaming controllers etc. since other users cannot enjoy them.
+- We will not list violent, discriminatory, explicit, illegal, harmful, misleading, spam, or otherwise inappropriate materials that could negatively impact users or our community.
