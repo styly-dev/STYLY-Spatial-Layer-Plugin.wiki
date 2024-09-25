@@ -78,7 +78,7 @@ To do this, select the `Cube` under `Play Video (Upload this prefab)` and the in
 
 In the `Video Player` section you will find parameters that can be changed according to the prefab that you want to create. In order to change the video, please use the following two sections:
 
-1. Source: Select if the video is hosted locally or online
-2. URL: The reference to the video
+1. Source: Select if the video is hosted online
+2. URL: The reference URL to the video
 
 With these changes the cube should be showing your selected video after you click the play button. Feel free to play with the other options to achieve a different result. When you are happy with the result, remember to upload the prefab to be able to use it.
