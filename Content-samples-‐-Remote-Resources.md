@@ -57,6 +57,8 @@ https://github.com/user-attachments/assets/49c824aa-ab6f-4d68-9f39-e0185717ba2e
 
 Unity Scene: `Remote Resources/Online Video/Online Video`
 
+[Try in app](https://spatial-layer.styly.cc/content/482750fd-12d4-4a30-9c07-4353418d3eff)
+
 Can you check behavior on tools?
 | Unity Editor | visionOS simulator |
 | ---- | ---- |
