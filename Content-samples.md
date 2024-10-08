@@ -33,6 +33,7 @@ Here's the list of samples
 | Interactions | Select Interaction | NO |
 | Interactions | Puzzle | NO |
 | Interactions | Movement Area Restriction | YES |
+| Interactions | Voice Recorder | NO |
 | VisualScripting | Audio Control | NO |
 | VisualScripting | Collision Detection | NO |
 | VisualScripting | Custom Events | NO |
