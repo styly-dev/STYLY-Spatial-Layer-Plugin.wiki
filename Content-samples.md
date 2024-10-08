@@ -53,7 +53,7 @@ Also, other samples are available in external repositories.
 | ---- | ---- |
 | OSC | [styly-dev/OSC-Sample_STYLY-for-VisionPro](https://github.com/styly-dev/OSC-Sample_STYLY-for-VisionPro) |
 | Animated Character | [styly-dev/AnimatedCharacter_STYLY-for-VisionPro](https://github.com/styly-dev/AnimatedCharacter_STYLY-for-VisionPro) |
-
+| Audio Spectrum | [from2001/Spectrum_VisualScriptingNodes](https://github.com/from2001/Spectrum_VisualScriptingNodes) |
 
 # Contribution
 You want to contribute as developer to add more samples? Why not?
