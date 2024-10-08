@@ -1,4 +1,4 @@
-Samples for use of hand tracking features.
+Samples for use of interactible features.
 Folder of this category: `Interactions/`
 
 # Head and Hand tracker
@@ -156,3 +156,15 @@ Can you check behavior on tools?
 | ❌ | ✅ |
 
 Unity Pro license required: YES
+
+# Voice Recorder
+This sample demonstrates recording microphone input and play the recorded audio.
+
+Unity Scene: `Interactions/Voice Recorder/Voice Recorder`
+
+[Try in app](https://spatial-layer.styly.cc/content/7ac9f097-7625-407c-a934-d0179dd779a0)
+
+Can you check behavior on tools?
+| Unity Editor | visionOS simulator |
+| ---- | ---- |
+| ✅ | ✅ |
