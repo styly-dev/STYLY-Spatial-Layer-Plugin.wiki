@@ -1,3 +1,6 @@
+# v1.1.6 - Oct 31st, 2024
+- Updated base Unity version to 2022.3.50. Please use the version for content creation.
+
 # v1.1.5 - Sep 19th, 2024
 - Microphone input support
 - PolySpatial version update to 1.3.9
