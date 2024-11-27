@@ -127,3 +127,19 @@ Can you check behavior on tools?
 | ✅ | ✅ |
 
 Unity Pro license required: NO
+
+# POST Json data
+This sample demonstrates how to post json data
+
+Unity Scene: `VisualScripting/Post Json/Post Json`
+
+
+
+[Try in app](https://spatial-layer.styly.cc/content/82a11336-a851-4cb8-97f4-b7be5056113c)
+
+Can you check behavior on tools?
+| Unity Editor | visionOS simulator |
+| ---- | ---- |
+| ✅ | ✅ |
+
+Unity Pro license required: NO
