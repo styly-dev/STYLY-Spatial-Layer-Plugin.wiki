@@ -1,3 +1,8 @@
+# v1.1.7 - Nov 25th, 2024
+- Cinemachine support
+- Bug fix: Mathf.Deg2Rad node error
+- VisualScripting version update to 1.9.5
+
 # v1.1.6 - Oct 31st, 2024
 - Updated base Unity version to 2022.3.50. Please use the version for content creation.
 
