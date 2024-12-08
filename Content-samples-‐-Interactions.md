@@ -31,6 +31,23 @@ Can you check behavior on tools?
 
 Unity Pro license required: NO
 
+
+# Hand Finger Tracker
+This sample demonstrates how to attach objects to fingertips.
+
+https://github.com/user-attachments/assets/d8cbe1c1-ea6e-44f8-9828-919312fc189f
+
+Unity Scene: `Interactions/Hand Finger Tracker/Hand Finger Tracker`
+
+[Try in app](https://spatial-layer.styly.cc/content/f887c734-2200-473a-92bd-f70d01bab9a4)
+
+Can you check behavior on tools?
+| Unity Editor | visionOS simulator |
+| ---- | ---- |
+| ✅ | ❌ |
+
+Unity Pro license required: NO
+
 # Grab Interaction
 A sample to interact with objects by grab. You can grab and scale cubes in this sample.
 
