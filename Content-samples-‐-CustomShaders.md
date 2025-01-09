@@ -3,7 +3,15 @@ However, please note that any changes made in Shader Graph will not be reflected
 
 # Stereo
 
-https://github.com/user-attachments/assets/eda21bc8-fcb5-43cd-895f-ab030cfdb0e6
+This is a shader for stereoscopic display of images or videos in Side-by-Side or Over-Under formats.
+It also supports transparency through chroma keying.
+* Display Adjustment: Disparity adjustment value.
+* Horizontal / Vertical Fade: Amount of fade-out applied to edges.
+* ChromaKey Color: Color used for masking.
+* Hue Range: Select colors within this range from the input mask color.
+* Fuzziness: Feathers the edges around the selection. Higher values result in a softer selection mask.
+
+https://github.com/user-attachments/assets/aba7c907-dcef-4b12-a0dd-a5a9b414329b
 
 Unity Scene: `CustomShaders/Stereo/Stereo ChromaKey`
 
