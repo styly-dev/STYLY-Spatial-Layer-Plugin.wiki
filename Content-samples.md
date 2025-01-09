@@ -6,6 +6,7 @@ This plugin has content sample scenes in `Assets/Samples-STYLY` folder. The samp
 - [VisualScripting](./Content-samples-%E2%80%90-VisualScripting)
 - [Interactions](./Content-samples-%E2%80%90-Interactions)
 - [Showcase](./Content-samples-%E2%80%90-Showcase)
+- [CustomShaders](./Content-samples-%E2%80%90-CustomShaders)
 
 Here's the list of samples
 
@@ -46,6 +47,7 @@ Here's the list of samples
 | VisualScripting | DateTime | NO |
 | Showcase | LogoAnimation | NO |
 | Showcase | PBR Materials | NO |
+| CustomShaders | Stereo | NO |
 
 Also, other samples are available in external repositories.
 
