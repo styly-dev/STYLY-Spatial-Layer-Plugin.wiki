@@ -104,7 +104,7 @@ This sample demonstrates how to parse a CSV data and use it for a content.
 
 Unity Scene: `VisualScripting/CSV Handling/CSV Handling`
 
-[Try in app](https://spatial-layer.styly.cc/content/002ce787-6f67-418f-9897-473efe799abd)
+[Try in app](https://spatial-layer.styly.cc/content/261aefc1-f52c-4811-988f-2112db599bcd)
 
 Can you check behavior on tools?
 | Unity Editor | visionOS simulator |
@@ -119,7 +119,7 @@ This sample demonstrates how to get current date and time and do math with it.
 
 Unity Scene: `VisualScripting/DateTime/DateTime`
 
-[Try in app](https://spatial-layer.styly.cc/content/333e2eeb-30ff-4cb6-b52d-e5fb343a4c7e)
+[Try in app](https://spatial-layer.styly.cc/content/7e5aafb6-d2bf-41d4-9641-a6f5b650a9f4)
 
 Can you check behavior on tools?
 | Unity Editor | visionOS simulator |
@@ -136,7 +136,7 @@ https://github.com/user-attachments/assets/d7845dfa-ea81-42a4-9a5d-a7f59512b208
 
 Unity Scene: `VisualScripting/Post Json/Post Json`
 
-[Try in app](https://spatial-layer.styly.cc/content/82a11336-a851-4cb8-97f4-b7be5056113c)
+[Try in app](https://spatial-layer.styly.cc/content/1c55e48d-1f62-465e-9f02-eeba885402fd)
 
 Can you check behavior on tools?
 | Unity Editor | visionOS simulator |
