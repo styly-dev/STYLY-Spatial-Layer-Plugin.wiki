@@ -20,6 +20,8 @@ https://github.com/user-attachments/assets/23b314f2-908f-4fd6-ba14-0bceab338fde
 
 Unity Scene: `Showcase/PBR Materials/PBR Materials`
 
+[Try in app](https://spatial-layer.styly.cc/content/87a07a44-d43f-478f-ac94-45130de856d4)
+
 Can you check behavior on tools?
 | Unity Editor | visionOS simulator |
 | ---- | ---- |
