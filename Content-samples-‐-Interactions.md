@@ -55,7 +55,7 @@ https://github.com/user-attachments/assets/9ff843e1-07ff-439f-9673-b82d5b7f1f19
 
 Unity Scene: `Interactions/Grab Interaction/Grab Interaction`
 
-[Try in app](https://spatial-layer.styly.cc/content/6fefdad7-5973-4ea4-a806-0e70a8a8eaa6)
+[Try in app](https://spatial-layer.styly.cc/content/45c0a787-3535-4d3a-8fb2-7c9c3d633c48)
 
 Can you check behavior on tools?
 | Unity Editor | visionOS simulator |
@@ -179,7 +179,7 @@ This sample demonstrates recording microphone input and play the recorded audio.
 
 Unity Scene: `Interactions/Voice Recorder/Voice Recorder`
 
-[Try in app](https://spatial-layer.styly.cc/content/7ac9f097-7625-407c-a934-d0179dd779a0)
+[Try in app](https://spatial-layer.styly.cc/content/a3c88432-3f9b-4164-a169-22154f14ef2f)
 
 Can you check behavior on tools?
 | Unity Editor | visionOS simulator |
