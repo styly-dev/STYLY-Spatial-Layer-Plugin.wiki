@@ -59,8 +59,6 @@ This sample demonstrates how to detect planes and assign colors to them dependin
 
 Unity Scene: `Spatial Recognition/Plane Detection/Plane Detection with Colors`
 
-[Try in app](https://spatial-layer.styly.cc/content/050c596f-0b99-44b1-9017-5b243c0872e4)
-
 Can you check behavior on tools?
 | Unity Editor | visionOS simulator |
 | ---- | ---- |
