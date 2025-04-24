@@ -22,7 +22,7 @@ https://github.com/user-attachments/assets/6db49bdc-920f-480c-b745-4ac9839011e8
 
 Unity Scene: `Interactions/Hand Gesture/Hand Gesture`
 
-[Try in app](https://spatial-layer.styly.cc/content/88e15e2e-814c-4f15-b736-acf1e730254b)
+[Try in app](https://spatial-layer.styly.cc/content/73051a69-c756-4576-bb68-15f5bbcec0fb)
 
 Can you check behavior on tools?
 | Unity Editor | visionOS simulator |
