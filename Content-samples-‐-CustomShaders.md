@@ -40,7 +40,7 @@ https://github.com/user-attachments/assets/aba7c907-dcef-4b12-a0dd-a5a9b414329b
 
 Unity Scene: `CustomShaders/Stereo/Stereo ChromaKey`
 
-[Try in app](https://spatial-layer.styly.cc/content/876cfdaf-505c-4e81-b8c0-0de0697068d9)
+[Try in app](https://spatial-layer.styly.cc/content/604ccb2f-f798-4ab4-8fa1-74213c21db45)
 
 Can you check behavior on tools?
 | Unity Editor | visionOS simulator |
