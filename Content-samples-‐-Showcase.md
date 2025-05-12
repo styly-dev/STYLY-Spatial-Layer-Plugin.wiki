@@ -28,3 +28,21 @@ Can you check behavior on tools?
 | ✅ | ✅ |
 
 
+
+# Dynamic Lighting
+Dynamic Lighting sample.
+
+https://github.com/user-attachments/assets/b6a91119-a903-440a-ad84-18a54cfb43d4
+
+Unity Scene: `Showcase/DynamicLighting/Dynamic Lighting (Unity Pro requred).unity`
+
+[Try in app](https://spatial-layer.styly.cc/content/35ce2f16-ddb6-4caa-a086-0ed3c71c3cc2)
+
+Can you check behavior on tools?
+| Unity Editor | visionOS simulator |
+| ---- | ---- |
+| ✅ | ✅ |
+
+Unity Pro license required: YES
+
+
